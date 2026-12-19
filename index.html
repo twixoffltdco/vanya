@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ваня — современный мессенджер для общения</title>
+  <meta name="description" content="Ваня — быстрый и удобный мессенджер. Скачайте бесплатно для Android.">
+  <meta name="theme-color" content="#007aff">
+  <meta property="og:title" content="Ваня — современный мессенджер">
+  <meta property="og:description" content="Быстрый и удобный мессенджер для общения. Скачайте APK.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/logo.svg">
+  <link rel="icon" href="img/favicon.ico" sizes="any">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <img src="img/logo.svg" alt="Ваня" width="34" height="34">
+        <span>Ваня</span>
+      </a>
+      <nav class="nav" id="mainNav">
+        <a href="index.html" class="active">Главная</a>
+        <a href="download.html">Скачать</a>
+        <a href="about.html">О проекте</a>
+        <a href="support.html">Поддержка</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:12px;">
+        <a href="download.html" class="btn btn-primary btn-sm">Скачать</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Меню"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="container" style="position:relative;z-index:1;">
+        <img src="img/logo.svg" alt="Ваня" class="hero-logo" width="110" height="110">
+        <h1>Ваня</h1>
+        <p class="hero-desc">Современный мессенджер для общения. Быстрый, удобный и сделанный с заботой о пользователях.</p>
+        <div class="hero-actions">
+          <a href="download.html" class="btn btn-primary btn-lg">Скачать Ваню</a>
+          <a href="#features" class="btn btn-ghost btn-lg">Возможности</a>
+        </div>
+        <p class="hero-meta" id="hero-version">Загрузка версии…</p>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <h2 class="section-title">Почему Ваня</h2>
+        <p class="section-sub">Всё, что нужно для комфортного общения в одном приложении</p>
+        <div class="features">
+          <div class="feature">
+            <div class="feature-icon">💬</div>
+            <h3>Быстрые чаты</h3>
+            <p>Мгновенная доставка сообщений — текст, голос, фото, видео и любые файлы.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">👥</div>
+            <h3>Группы и каналы</h3>
+            <p>Создавайте группы для друзей и каналы для широкой аудитории. Удобное управление.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">🔒</div>
+            <h3>Конфиденциальность</h3>
+            <p>Гибкие настройки приватности. Вы контролируете, кто видит ваш профиль и сообщения.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">📱</div>
+            <h3>Лёгкий и быстрый</h3>
+            <p>Оптимизирован для слабых устройств и медленного интернета. Работает стабильно.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">🎵</div>
+            <h3>Музыка и медиа</h3>
+            <p>Делитесь музыкой, голосовыми сообщениями и медиафайлами прямо в чатах.</p>
+          </div>
+          <div class="feature">
+            <div class="feature-icon">⚡</div>
+            <h3>Регулярные обновления</h3>
+            <p>Мы постоянно улучшаем приложение, добавляя новые функции и исправляя ошибки.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Security -->
+    <section class="section" style="padding-top:20px;">
+      <div class="container">
+        <div class="security">
+          <h2>Безопасность и конфиденциальность</h2>
+          <p>Мы серьёзно относимся к защите ваших данных. Подробности о том, какие данные обрабатываются — в Политике конфиденциальности.</p>
+          <a href="privacy.html" class="btn btn-ghost">Политика конфиденциальности</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section">
+      <div class="container" style="text-align:center;">
+        <h2 class="section-title">Готовы начать?</h2>
+        <p class="section-sub">Скачайте Ваня и присоединяйтесь к общению</p>
+        <a href="download.html" class="btn btn-primary btn-lg">Скачать APK</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <img src="img/logo.svg" alt="" width="32" height="32">
+            <span>Ваня</span>
+          </a>
+          <p>Современный мессенджер для комфортного общения.</p>
+        </div>
+        <div>
+          <h4>Продукт</h4>
+          <a href="download.html">Скачать</a>
+          <a href="versions.html">Версии</a>
+          <a href="about.html">О проекте</a>
+        </div>
+        <div>
+          <h4>Документы</h4>
+          <a href="terms.html">Условия использования</a>
+          <a href="privacy.html">Политика конфиденциальности</a>
+          <a href="support.html">Поддержка</a>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <a href="mailto:support@vanya.app">support@vanya.app</a>
+          <a href="support.html">Центр поддержки</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Ваня. Все права защищены.</p>
+        <p>Не связан с MAX, Telegram или другими мессенджерами.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/versions.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "Ваня — современный мессенджер",
+  "short_name": "Ваня",
+  "description": "Современный мессенджер для общения",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d0d0d",
+  "theme_color": "#007aff",
+  "icons": [{ "src": "img/logo.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
