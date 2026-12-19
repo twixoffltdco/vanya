@@ -8,7 +8,7 @@
  * сайт автоматически покажет его как актуальную версию.
  */
 window.VANYA_CONFIG = {
-  githubRepo: 'YOUR_USER/vanya-releases',   // ← ЗАМЕНИТЕ НА СВОЙ
+  githubRepo: 'twixoffltdco/vanya',   // ← ЗАМЕНИТЕ НА СВОЙ
   // Необязательно: фильтр по имени ассета (если в релизе несколько файлов)
   apkNameContains: '.apk'
 };
